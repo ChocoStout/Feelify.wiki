@@ -1,0 +1,1 @@
+En esta seccion ire mencionando las tecnologias que quiero implementar en el proyecto (lenguajes de programacion, patrones de diseño, etc.) y aquellas que ya estan implementadas
